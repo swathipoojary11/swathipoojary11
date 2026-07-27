@@ -1,4 +1,4 @@
-# 👩‍💻 Swati Poojary
+#  Swati Poojary
 
 **Engineering Student | Full-Stack Developer | Creative Designer**
 
@@ -6,15 +6,15 @@ Engineering student passionate about building practical web solutions and explor
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I'm currently pursuing my engineering degree while developing skills in full-stack web development. My approach to coding focuses on creating clean, maintainable solutions that address real-world needs. Beyond programming, I'm interested in video editing and creative design, which helps me think about user experience from different perspectives.
-- 🌱 **Currently diving deep into** Data Structures, Algorithms, and Advanced Backend Concepts
+-  **Currently diving deep into** Data Structures, Algorithms, and Advanced Backend Concepts
   
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -42,7 +42,7 @@ I'm currently pursuing my engineering degree while developing skills in full-sta
 
 
 
-## 🚀 Vercel Deployed Projects
+##  Vercel Deployed Projects
 
 Check out my live projects deployed on Vercel:
 
@@ -53,14 +53,14 @@ Check out my live projects deployed on Vercel:
 | Car garage website | [🔗 Visit](https://swathi-car-garage.vercel.app) | ![Vercel](https://img.shields.io/badge/-Live-成功?style=flat-square&logo=vercel&logoColor=white) |
 
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=swathipoojary11&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swathipoojary11&layout=compact&langs_count=7&theme=radical"/>
 </div>
 
-### 🔥 Streak Stats
+###  Streak Stats
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=swathipoojary11&theme=radical)
 
 ### 📈 Contribution Graph
@@ -68,7 +68,7 @@ Check out my live projects deployed on Vercel:
 
 
 
-## 📫 Let's Connect!
+##  Let's Connect!
 
 I'm always interested in collaborating on projects or discussing new ideas. Feel free to reach out!
 
@@ -77,7 +77,7 @@ I'm always interested in collaborating on projects or discussing new ideas. Feel
 
 
 
-## 💡 Recent Activity
+## Recent Activity
 
 <!-- This section will automatically update with your recent GitHub activity -->
 <!-- You can use github-readme-activity-graph or similar tools -->
@@ -90,7 +90,7 @@ I'm always interested in collaborating on projects or discussing new ideas. Feel
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=swathipoojary11&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views"/>
   
-  ### ⭐ From [swathipoojary11](https://github.com/swathipoojary11)
+  ### From [swathipoojary11](https://github.com/swathipoojary11)
   
   *"Code is like humor. When you have to explain it, it's bad." – Cory House*
   
