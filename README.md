@@ -1,6 +1,6 @@
 #  Swati Poojary
 
-**Engineering Student | Full-Stack Developer | Creative Designer**
+**Engineering Student | Creative Designer**
 
 Engineering student passionate about building practical web solutions and exploring creative technologies. I enjoy working on projects that combine functionality with thoughtful design.
 
