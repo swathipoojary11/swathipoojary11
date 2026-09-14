@@ -9,7 +9,7 @@ Engineering student passionate about building practical web solutions and explor
 ##  About Me
 
 I'm currently pursuing my engineering degree while developing skills in full-stack web development. My approach to coding focuses on creating clean, maintainable solutions that address real-world needs. Beyond programming, I'm interested in video editing and creative design, which helps me think about user experience from different perspectives.
--  **Currently diving deep into** Data Structures, Algorithms, and Advanced Backend Concepts
+-  **Currently diving deep into** Data Structures, Data Science
   
 
 ---
