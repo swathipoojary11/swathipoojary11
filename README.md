@@ -1,4 +1,4 @@
-#  Swati Poojary
+#  Swathi Poojary
 
 **Engineering Student | Creative Designer**
 
